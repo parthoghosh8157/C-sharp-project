@@ -10,11 +10,31 @@ using System.Windows.Forms;
 
 namespace SMS
 {
-    public partial class Form1 : Form
+    public partial class FrmUserSelection : Form
     {
-        public Form1()
+        public FrmUserSelection()
         {
             InitializeComponent();
+        }
+
+        private void pictureBox5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label9_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label8_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label13_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
