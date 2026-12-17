@@ -36,5 +36,12 @@ namespace SMS
         {
 
         }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            Accouuntant_Login a = new Accouuntant_Login();
+            a.Show();
+            this.Hide();
+        }
     }
 }
