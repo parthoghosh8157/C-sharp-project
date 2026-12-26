@@ -31,12 +31,11 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Accouuntant_Login));
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.txtuname = new System.Windows.Forms.TextBox();
+            this.txtid = new System.Windows.Forms.TextBox();
             this.txtpass = new System.Windows.Forms.TextBox();
             this.lvlerrormsg1 = new System.Windows.Forms.Label();
             this.lvlerrormsg2 = new System.Windows.Forms.Label();
             this.btnacclogin = new System.Windows.Forms.Button();
-            this.linklvlforgotpass = new System.Windows.Forms.LinkLabel();
             this.linklvlbacktouser = new System.Windows.Forms.LinkLabel();
             this.button2 = new System.Windows.Forms.Button();
             this.SuspendLayout();
@@ -46,11 +45,11 @@
             this.label1.AutoSize = true;
             this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(564, 264);
+            this.label1.Location = new System.Drawing.Point(613, 264);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(93, 20);
+            this.label1.Size = new System.Drawing.Size(32, 20);
             this.label1.TabIndex = 0;
-            this.label1.Text = "User Name :";
+            this.label1.Text = "ID :";
             this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // label2
@@ -64,12 +63,12 @@
             this.label2.TabIndex = 1;
             this.label2.Text = "Password :";
             // 
-            // txtuname
+            // txtid
             // 
-            this.txtuname.Location = new System.Drawing.Point(663, 264);
-            this.txtuname.Name = "txtuname";
-            this.txtuname.Size = new System.Drawing.Size(286, 22);
-            this.txtuname.TabIndex = 2;
+            this.txtid.Location = new System.Drawing.Point(663, 264);
+            this.txtid.Name = "txtid";
+            this.txtid.Size = new System.Drawing.Size(286, 22);
+            this.txtid.TabIndex = 2;
             // 
             // txtpass
             // 
@@ -108,22 +107,11 @@
             this.btnacclogin.UseVisualStyleBackColor = false;
             this.btnacclogin.Click += new System.EventHandler(this.btnacclogin_Click);
             // 
-            // linklvlforgotpass
-            // 
-            this.linklvlforgotpass.AutoSize = true;
-            this.linklvlforgotpass.Font = new System.Drawing.Font("Segoe UI Semibold", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.linklvlforgotpass.Location = new System.Drawing.Point(565, 386);
-            this.linklvlforgotpass.Name = "linklvlforgotpass";
-            this.linklvlforgotpass.Size = new System.Drawing.Size(111, 17);
-            this.linklvlforgotpass.TabIndex = 7;
-            this.linklvlforgotpass.TabStop = true;
-            this.linklvlforgotpass.Text = "Forgot Password";
-            // 
             // linklvlbacktouser
             // 
             this.linklvlbacktouser.AutoSize = true;
             this.linklvlbacktouser.Font = new System.Drawing.Font("Segoe UI Semibold", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.linklvlbacktouser.Location = new System.Drawing.Point(772, 386);
+            this.linklvlbacktouser.Location = new System.Drawing.Point(968, 25);
             this.linklvlbacktouser.Name = "linklvlbacktouser";
             this.linklvlbacktouser.Size = new System.Drawing.Size(177, 17);
             this.linklvlbacktouser.TabIndex = 8;
@@ -152,12 +140,11 @@
             this.ClientSize = new System.Drawing.Size(1182, 703);
             this.Controls.Add(this.button2);
             this.Controls.Add(this.linklvlbacktouser);
-            this.Controls.Add(this.linklvlforgotpass);
             this.Controls.Add(this.btnacclogin);
             this.Controls.Add(this.lvlerrormsg2);
             this.Controls.Add(this.lvlerrormsg1);
             this.Controls.Add(this.txtpass);
-            this.Controls.Add(this.txtuname);
+            this.Controls.Add(this.txtid);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Name = "Accouuntant_Login";
@@ -171,12 +158,11 @@
 
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.TextBox txtuname;
+        private System.Windows.Forms.TextBox txtid;
         private System.Windows.Forms.TextBox txtpass;
         private System.Windows.Forms.Label lvlerrormsg1;
         private System.Windows.Forms.Label lvlerrormsg2;
         private System.Windows.Forms.Button btnacclogin;
-        private System.Windows.Forms.LinkLabel linklvlforgotpass;
         private System.Windows.Forms.LinkLabel linklvlbacktouser;
         private System.Windows.Forms.Button button2;
     }

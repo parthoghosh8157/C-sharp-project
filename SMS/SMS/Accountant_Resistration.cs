@@ -2,25 +2,52 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Xml.Schema;
 
 namespace SMS
 {
     public partial class Accountant_Resistration : Form
     {
+        private void connection()
+        {
+            using (SqlConnection conn = new SqlConnection(@"Data Source=ASUS_TUF_A15\SQLEXPRESS;Initial Catalog=SMSDB;Integrated Security=True;"))
+            {
+                conn.Open();
+
+                string query = @"INSERT INTO ACCOUNTANT(FullName, PhoneNumber, Username, DOB, Email,PresentAddress, PermanentAddress, Gender, PasswordHash)VALUES(@name, @phone, @username, @dob, @email,@preadd, @peradd, @gender, @password);SELECT CAST(SCOPE_IDENTITY() AS INT);";
+                SqlCommand cmd = new SqlCommand(query, conn);
+                cmd.Parameters.AddWithValue("@name", fullName);
+                cmd.Parameters.AddWithValue("@phone", phone);
+                cmd.Parameters.AddWithValue("@username", userName);
+                cmd.Parameters.AddWithValue("@dob", dob);
+                cmd.Parameters.AddWithValue("@email", email);
+                cmd.Parameters.AddWithValue("@preadd", presentAddress);
+                cmd.Parameters.AddWithValue("@peradd", permanentAddress);
+                cmd.Parameters.AddWithValue("@gender", gender);
+                cmd.Parameters.AddWithValue("@password", password);
+                int newID = Convert.ToInt32(cmd.ExecuteScalar());
+                MessageBox.Show("Registration Successful!\n\n" + "Your Accountant ID is: " + newID +"\nYour Password is: " + password,"Registration");
+            }
+        }
         private string fullName,phone,userName,email,permanentAddress,
-            presentAddress,password,confirmPassword;
+            presentAddress,password,confirmPassword,gender;
+        private DateTime dob;
 
         private void errorlvlphone_Click(object sender, EventArgs e)
         {
 
         }
 
-        private DateTime dob;
+        private void groupBox1_Enter(object sender, EventArgs e)
+        {
+
+        }
         public Accountant_Resistration()
         {
             InitializeComponent();
@@ -36,7 +63,7 @@ namespace SMS
             errorlvlname.Text = errorlvlphone.Text = errorlvluname.Text =  errorlvldob.Text=errorlvlemail.Text = errorlvlperadd.Text = errorlvlpreadd.Text = "";
             if (txtfullname.Text=="")
             {
-                errorlvlname.Text = "Enter Full Name";
+                errorlvlname.Text = "*";
             }
             else
             {
@@ -44,7 +71,7 @@ namespace SMS
             }
             if (txtpnumber.Text == "")
             {
-                errorlvlphone.Text = "Enter phone number";
+                errorlvlphone.Text = "*";
             }
             else
             {
@@ -52,7 +79,7 @@ namespace SMS
             }
             if (txtuname.Text == "")
             {
-                errorlvluname.Text = "Enter User name";
+                errorlvluname.Text = "*";
             }
             else
             {
@@ -61,7 +88,7 @@ namespace SMS
             dob = System.Convert.ToDateTime(dateTimePicker1.Text);
             if(dob == DateTime.Today)
             {
-                errorlvldob.Text = "Select Date of Birth";
+                errorlvldob.Text = "*";
             }
             else
             {
@@ -69,7 +96,7 @@ namespace SMS
             }
             if (txtemail.Text == "")
             {
-                errorlvlemail.Text = "Enter Email Address";
+                errorlvlemail.Text = "*";
             }
             else
             {
@@ -77,7 +104,7 @@ namespace SMS
             }
             if (rtxtpreadd.Text == "")
             {
-                errorlvlpreadd.Text = "Enter present address";
+                errorlvlpreadd.Text = "*";
             }
             else
             {
@@ -85,27 +112,41 @@ namespace SMS
             }
             if (rtxtperadd.Text=="")
             {
-                errorlvlperadd.Text = "Enter Permanent address";
+                errorlvlperadd.Text = "*";
             }
             else
             {
                 permanentAddress = rtxtperadd.Text;
             }
-            if (txtpass.Text=="")
+            if (txtpass.Text == "")
             {
-                errorlvlpass.Text = "Enter password";
+                errorlvlpass.Text = "*";
             }
             else
             {
                 password = txtpass.Text;
             }
-            if (txtconpass.Text == "")
+            if (rbmail.Checked == false && rbfemail.Checked== false && rbother.Checked==false) 
             {
-                errorlvlconpass.Text = "Enter confirm password";
+                errorlvlgender.Text = "*";
             }
             else
             {
-                confirmPassword = txtconpass.Text;
+                if (rbmail.Checked == true)
+                {
+                    gender = "Male";
+                }
+                else if(rbfemail.Checked == true)
+                {
+                    gender = "Femail";
+                }
+                else
+                {
+                    gender = "Other";
+                }
+                
+                connection();
+
             }
         }
 
