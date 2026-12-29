@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -11,8 +12,11 @@ using System.Xml.Linq;
 
 namespace School_Management_System
 {
+
     public partial class Form1 : Form
     {
+       
+
         private string name,pass;
 
         public Form1()
@@ -53,7 +57,8 @@ namespace School_Management_System
             else if (txtname.Text == name && txtpass.Text == pass)
             {
                 lbename.Text = lbepass.Text = "";
-                MessageBox.Show("sucksesfully loged in");
+                
+
                 Homepage h = new Homepage(name);
                 h.Show();
                 this.Hide();

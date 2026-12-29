@@ -33,9 +33,7 @@ namespace School_Management_System
 
         private void button3_Click(object sender, EventArgs e)
         {
-            Assignment a =new Assignment();
-            a.Show();
-            this.Hide();
+           
         }
 
         private void label8_Click(object sender, EventArgs e)

@@ -36,10 +36,6 @@
             this.label8 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.button2 = new System.Windows.Forms.Button();
-            this.panel5 = new System.Windows.Forms.Panel();
-            this.label9 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.button3 = new System.Windows.Forms.Button();
             this.panel7 = new System.Windows.Forms.Panel();
             this.label6 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
@@ -59,7 +55,6 @@
             this.lblwelcome = new System.Windows.Forms.Label();
             this.panel3.SuspendLayout();
             this.panel4.SuspendLayout();
-            this.panel5.SuspendLayout();
             this.panel7.SuspendLayout();
             this.panel8.SuspendLayout();
             this.panel9.SuspendLayout();
@@ -72,15 +67,15 @@
             this.panel3.Controls.Add(this.label11);
             this.panel3.Controls.Add(this.label7);
             this.panel3.Controls.Add(this.button6);
-            this.panel3.Location = new System.Drawing.Point(480, 414);
+            this.panel3.Location = new System.Drawing.Point(734, 202);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(215, 194);
+            this.panel3.Size = new System.Drawing.Size(215, 406);
             this.panel3.TabIndex = 2;
             // 
             // label11
             // 
             this.label11.AutoSize = true;
-            this.label11.Location = new System.Drawing.Point(36, 101);
+            this.label11.Location = new System.Drawing.Point(45, 236);
             this.label11.Name = "label11";
             this.label11.Size = new System.Drawing.Size(152, 32);
             this.label11.TabIndex = 8;
@@ -90,7 +85,7 @@
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(23, 39);
+            this.label7.Location = new System.Drawing.Point(23, 85);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(174, 52);
             this.label7.TabIndex = 7;
@@ -99,7 +94,7 @@
             // button6
             // 
             this.button6.BackColor = System.Drawing.SystemColors.Info;
-            this.button6.Location = new System.Drawing.Point(69, 140);
+            this.button6.Location = new System.Drawing.Point(76, 348);
             this.button6.Name = "button6";
             this.button6.Size = new System.Drawing.Size(75, 35);
             this.button6.TabIndex = 5;
@@ -148,47 +143,6 @@
             this.button2.Text = "Open";
             this.button2.UseVisualStyleBackColor = false;
             this.button2.Click += new System.EventHandler(this.button2_Click);
-            // 
-            // panel5
-            // 
-            this.panel5.BackColor = System.Drawing.Color.LightCyan;
-            this.panel5.Controls.Add(this.label9);
-            this.panel5.Controls.Add(this.label3);
-            this.panel5.Controls.Add(this.button3);
-            this.panel5.Location = new System.Drawing.Point(734, 202);
-            this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(215, 190);
-            this.panel5.TabIndex = 3;
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(41, 91);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(93, 32);
-            this.label9.TabIndex = 4;
-            this.label9.Text = "Give and take \r\nSubmissions";
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(48, 29);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(132, 52);
-            this.label3.TabIndex = 3;
-            this.label3.Text = "Assignments\r\n\r\n";
-            // 
-            // button3
-            // 
-            this.button3.BackColor = System.Drawing.SystemColors.Info;
-            this.button3.Location = new System.Drawing.Point(71, 132);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(75, 39);
-            this.button3.TabIndex = 2;
-            this.button3.Text = "Open";
-            this.button3.UseVisualStyleBackColor = false;
-            this.button3.Click += new System.EventHandler(this.button3_Click);
             // 
             // panel7
             // 
@@ -278,7 +232,7 @@
             this.panel9.Controls.Add(this.label12);
             this.panel9.Controls.Add(this.label4);
             this.panel9.Controls.Add(this.button7);
-            this.panel9.Location = new System.Drawing.Point(734, 414);
+            this.panel9.Location = new System.Drawing.Point(480, 414);
             this.panel9.Name = "panel9";
             this.panel9.Size = new System.Drawing.Size(215, 194);
             this.panel9.TabIndex = 4;
@@ -376,7 +330,6 @@
             this.Controls.Add(this.panel9);
             this.Controls.Add(this.panel8);
             this.Controls.Add(this.panel7);
-            this.Controls.Add(this.panel5);
             this.Controls.Add(this.panel4);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
@@ -386,8 +339,6 @@
             this.panel3.PerformLayout();
             this.panel4.ResumeLayout(false);
             this.panel4.PerformLayout();
-            this.panel5.ResumeLayout(false);
-            this.panel5.PerformLayout();
             this.panel7.ResumeLayout(false);
             this.panel7.PerformLayout();
             this.panel8.ResumeLayout(false);
@@ -404,25 +355,21 @@
         private System.Windows.Forms.Panel panel2;
         private System.Windows.Forms.Panel panel3;
         private System.Windows.Forms.Panel panel4;
-        private System.Windows.Forms.Panel panel5;
         private System.Windows.Forms.Panel panel7;
         private System.Windows.Forms.Panel panel8;
         private System.Windows.Forms.Panel panel9;
         private System.Windows.Forms.Button button7;
         private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button3;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Button button6;
         private System.Windows.Forms.Button button4;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label11;
         private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Label label12;

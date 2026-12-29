@@ -186,10 +186,11 @@ namespace School_Management_System
        lblpass.Text == "")
             {
                 MessageBox.Show("Registration Successful");
-
+                Connect();
                 Form1 f=new Form1(name,pass);
                 f.Show();
-                Connect();
+                this.Hide();
+                
 
             }
             
